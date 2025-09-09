@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BharatRides | India's Premier Vehicle Rental Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">BharatRides</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Vehicles</a>
+            <a href="#">Locations</a>
+            <a href="#">Pricing</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Ride Across Incredible India 🚀</h1>
+        <p>Rent Bikes, Cars & EVs with One Click. <span class="typing-text" id="typing-text"></span></p>
+        <a href="#" class="btn" id="book-now-btn">Book Now</a>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat">
+                <div class="stat-number" id="stat-vehicles">850+</div>
+                <div class="stat-label">Vehicles</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="stat-customers">25K+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="stat-locations">75+</div>
+                <div class="stat-label">Cities</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="stat-rides">200K+</div>
+                <div class="stat-label">Rides Completed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicles Section -->
+    <section class="vehicles">
+        <h2 class="section-title">Our Fleet</h2>
+
+        <div class="category-selector">
+            <button class="category-btn active" data-category="all">All Vehicles</button>
+            <button class="category-btn" data-category="bike">Bikes</button>
+            <button class="category-btn" data-category="scooter">Scooters</button>
+            <button class="category-btn" data-category="car">Cars</button>
+            <button class="category-btn" data-category="suv">SUVs</button>
+            <button class="category-btn" data-category="ev">Electric Vehicles</button>
+        </div>
+
+        <div class="vehicle-container">
+            <!-- Bikes -->
+            <div class="vehicle-card" data-type="bike">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="TVS Apache RTR 160">
+                <h3>TVS Apache RTR 160</h3>
+                <div class="price">₹499/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 40 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 160cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="bike">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Bajaj Pulsar 150">
+                <h3>Bajaj Pulsar 150</h3>
+                <div class="price">₹449/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 45 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 150cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="bike">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Hero Splendor Plus">
+                <h3>Hero Splendor Plus</h3>
+                <div class="price">₹399/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 60 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 100cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="bike">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Royal Enfield Classic 350">
+                <h3>Royal Enfield Classic 350</h3>
+                <div class="price">₹899/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 35 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 350cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <!-- Scooters -->
+            <div class="vehicle-card" data-type="scooter">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Honda Activa 6G">
+                <h3>Honda Activa 6G</h3>
+                <div class="price">₹399/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 45 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 110cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="scooter">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="TVS Jupiter">
+                <h3>TVS Jupiter</h3>
+                <div class="price">₹379/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 50 kmpl</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 110cc</span>
+                    <span><i class="fas fa-bolt"></i> Petrol</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <!-- Cars -->
+            <div class="vehicle-card" data-type="car">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Maruti Suzuki Swift">
+                <h3>Maruti Suzuki Swift</h3>
+                <div class="price">₹1499/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 22 kmpl</span>
+                    <span><i class="fas fa-car"></i> Petrol</span>
+                    <span><i class="fas fa-user"></i> 5 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="car">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Hyundai i20">
+                <h3>Hyundai i20</h3>
+                <div class="price">₹1699/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 20 kmpl</span>
+                    <span><i class="fas fa-car"></i> Petrol</span>
+                    <span><i class="fas fa-user"></i> 5 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="car">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Honda City">
+                <h3>Honda City</h3>
+                <div class="price">₹1999/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 18 kmpl</span>
+                    <span><i class="fas fa-car"></i> Petrol</span>
+                    <span><i class="fas fa-user"></i> 5 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <!-- SUVs -->
+            <div class="vehicle-card" data-type="suv">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Hyundai Creta">
+                <h3>Hyundai Creta</h3>
+                <div class="price">₹2499/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 17 kmpl</span>
+                    <span><i class="fas fa-car"></i> Petrol</span>
+                    <span><i class="fas fa-user"></i> 5 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="suv">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Toyota Fortuner">
+                <h3>Toyota Fortuner</h3>
+                <div class="price">₹3999/day</div>
+                <div class="details">
+                    <span><i class="fas fa-gas-pump"></i> 12 kmpl</span>
+                    <span><i class="fas fa-car"></i> Diesel</span>
+                    <span><i class="fas fa-user"></i> 7 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <!-- Electric Vehicles -->
+            <div class="vehicle-card" data-type="ev">
+                <img src="https://images.unsplash.com/photo-1593941707882-a5bba53377fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Tata Nexon EV">
+                <h3>Tata Nexon EV</h3>
+                <div class="price">₹2499/day</div>
+                <div class="details">
+                    <span><i class="fas fa-bolt"></i> Electric</span>
+                    <span><i class="fas fa-road"></i> 312 km range</span>
+                    <span><i class="fas fa-user"></i> 5 Seater</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="vehicle-card" data-type="ev">
+                <img src="https://images.unsplash.com/photo-1593941707882-a5bba53377fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    alt="Ola S1 Pro">
+                <h3>Ola S1 Pro</h3>
+                <div class="price">₹699/day</div>
+                <div class="details">
+                    <span><i class="fas fa-bolt"></i> Electric</span>
+                    <span><i class="fas fa-road"></i> 181 km range</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 110 kmph</span>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <h2 class="section-title">How It Works</h2>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <i class="fas fa-search"></i>
+                <h3>Choose Your Vehicle</h3>
+                <p>Browse our extensive fleet and select the perfect vehicle for your needs.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <i class="fas fa-calendar-check"></i>
+                <h3>Book Online</h3>
+                <p>Select your dates and complete the booking process in just a few clicks.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <i class="fas fa-car"></i>
+                <h3>Pick Up Your Vehicle</h3>
+                <p>Visit our location at your selected time to pick up your vehicle.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <i class="fas fa-road"></i>
+                <h3>Enjoy Your Ride</h3>
+                <p>Experience the joy of driving a premium vehicle with complete peace of mind.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <h2 class="section-title">Why Choose BharatRides?</h2>
+
+        <div class="benefits-container">
+            <div class="benefit">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>No Hidden Charges</h3>
+                <p>Transparent pricing with no surprises. All taxes and insurance included in the quoted price.</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Fully Insured Vehicles</h3>
+                <p>All our vehicles come with comprehensive insurance coverage for your peace of mind.</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-tools"></i>
+                <h3>24/7 Roadside Assistance</h3>
+                <p>Our support team is available round the clock to assist you in case of any emergencies.</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-sync-alt"></i>
+                <h3>Flexible Rental Periods</h3>
+                <p>Rent for hours, days, weeks, or even months with customized packages to suit your needs.</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Pan-India Presence</h3>
+                <p>With locations in over 75 cities, you can pick up and drop off vehicles at your convenience.</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-leaf"></i>
+                <h3>Eco-Friendly Options</h3>
+                <p>Choose from our range of electric vehicles to reduce your carbon footprint.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations">
+        <h2 class="section-title">Our Locations</h2>
+
+        <div class="cities-container">
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Delhi</h3>
+                <p>10+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Mumbai</h3>
+                <p>8+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Bangalore</h3>
+                <p>12+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Chennai</h3>
+                <p>6+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Hyderabad</h3>
+                <p>7+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Kolkata</h3>
+                <p>5+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Pune</h3>
+                <p>4+ locations</p>
+            </div>
+
+            <div class="city-card">
+                <i class="fas fa-city"></i>
+                <h3>Jaipur</h3>
+                <p>3+ locations</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About BharatRides</h2>
+                <p>Founded in 2015, BharatRides has grown to become one of India's most trusted vehicle rental services.
+                    We started with a simple mission: to make quality transportation accessible to everyone across
+                    India.</p>
+                <p>Today, with a fleet of over 850 vehicles spread across 75+ cities, we serve thousands of customers
+                    every month, from daily commuters to vacationing families and business travelers.</p>
+
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-award"></i>
+                        <h3>Quality Service</h3>
+                        <p>Awarded Best Rental Service 2022</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <h3>Customer First</h3>
+                        <p>25,000+ satisfied customers</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-building"></i>
+                        <h3>Nationwide</h3>
+                        <p>75+ cities across India</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>Our Services</h2>
+                <p>We offer a wide range of services to meet all your transportation needs:</p>
+                <ul style="list-style-type: none; line-height: 2;">
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Short-term and long-term rentals</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Corporate fleet solutions</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Luxury vehicle experiences</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Electric vehicle subscriptions</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Airport pickup and drop-off</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Custom rental packages</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Self-drive and chauffeur-driven
+                        options</li>
+                    <li><i class="fas fa-check" style="color: var(--accent);"></i> Bike rentals for delivery partners
+                    </li>
+                </ul>
+
+                <h2 style="margin-top: 2rem;">Our Mission</h2>
+                <p>To provide sustainable, innovative, and accessible transportation solutions that empower people to
+                    explore India while reducing their environmental impact.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <p class="testimonial-text">"BharatRides made my Goa trip unforgettable! The Royal Enfield I rented was
+                    in perfect condition. The booking process was seamless, and the staff was extremely helpful with
+                    local route suggestions."</p>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Rajesh Kumar">
+                    <div class="author-details">
+                        <h4>Rajesh Kumar</h4>
+                        <p>Software Engineer, Bangalore</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">"I've been using BharatRides for my daily commute for over a year now. Their
+                    monthly bike rental package is very affordable, and their maintenance service is excellent. Highly
+                    recommended!"</p>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Priya Sharma">
+                    <div class="author-details">
+                        <h4>Priya Sharma</h4>
+                        <p>College Student, Delhi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">"We rented a Toyota Fortuner for our family trip to Ladakh. The vehicle was
+                    perfectly maintained and handled the rough terrain with ease. The 24/7 support gave us great peace
+                    of mind throughout our journey."</p>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Vikram Singh">
+                    <div class="author-details">
+                        <h4>Vikram Singh</h4>
+                        <p>Business Owner, Mumbai</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    What documents do I need to rent a vehicle? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>You'll need a valid driver's license, a credit card in your name, and proof of address. For
+                        international renters, an international driving permit may be required in addition to your home
+                        country's license.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is your cancellation policy? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>You can cancel your reservation free of charge up to 24 hours before your scheduled pickup time.
+                        Cancellations within 24 hours may incur a fee. Please check our terms and conditions for
+                        specific details.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you offer long-term rentals? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we offer competitive rates for long-term rentals. Please contact our customer service team
+                        for customized quotes for rentals longer than 30 days. We offer special discounts for monthly
+                        and quarterly rentals.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Are there any age restrictions for renting? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Renters must be at least 21 years old with a valid driving license. For certain vehicle
+                        categories and luxury models, the minimum age may be 25. Young driver fees may apply for renters
+                        under 25.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you provide roadside assistance? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, all our rentals include 24/7 roadside assistance. Our team is always available to help with
+                        any issues you may encounter during your rental period. This service is free for all customers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I take the vehicle to another state? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, our vehicles can be taken to other states. However, please inform us in advance as
+                        inter-state travel may require additional documentation. Some restrictions may apply for certain
+                        border areas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What happens if I return the vehicle late? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We understand that sometimes delays happen. If you think you'll be late, please contact us as
+                        soon as possible. Late returns may incur additional charges as per our policy.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you offer insurance coverage? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, all our rentals include basic insurance coverage. You can also opt for additional coverage
+                        for extra protection. Please refer to our terms and conditions for detailed information about
+                        insurance coverage.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I modify my reservation after booking? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, you can modify your reservation subject to availability. Changes may be made through our
+                        website or by contacting our customer service team. Modification fees may apply depending on the
+                        changes.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What payment methods do you accept? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We accept all major credit cards, debit cards, net banking, UPI, and mobile wallets. Cash
+                        payments may be accepted at some locations, but advance online payment is preferred.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <h2 class="section-title">Stay Updated</h2>
+        <p>Subscribe to our newsletter for exclusive offers and updates</p>
+
+        <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>BharatRides</h3>
+                <p>India's premier vehicle rental service with a wide range of bikes, cars, and EVs across 75+ cities.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="#">Home</a></p>
+                <p><a href="#">Vehicles</a></p>
+                <p><a href="#">Locations</a></p>
+                <p><a href="#">Pricing</a></p>
+                <p><a href="#">About Us</a></p>
+                <p><a href="#">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Tech Park, Bengaluru, Karnataka 560001</p>
+                <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                <p><i class="fas fa-envelope"></i> info@bharatrides.com</p>
+                <p><i class="fas fa-headset"></i> 24/7 Customer Support: 1800-123-4567</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Operating Hours</h3>
+                <p>Monday-Friday: 8:00 AM - 10:00 PM</p>
+                <p>Saturday: 9:00 AM - 8:00 PM</p>
+                <p>Sunday: 10:00 AM - 6:00 PM</p>
+                <p>Emergency support available 24/7</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 BharatRides. All rights reserved. | Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2>Book Your Vehicle</h2>
+            <form id="booking-form">
+                <div class="input-group">
+                    <label for="vehicle-type">Vehicle Type</label>
+                    <select id="vehicle-type" required>
+                        <option value="">Select a vehicle</option>
+                        <optgroup label="Bikes">
+                            <option value="apache">TVS Apache RTR 160 - ₹499/day</option>
+                            <option value="pulsar">Bajaj Pulsar 150 - ₹449/day</option>
+                            <option value="splendor">Hero Splendor Plus - ₹399/day</option>
+                            <option value="classic">Royal Enfield Classic 350 - ₹899/day</option>
+                        </optgroup>
+                        <optgroup label="Scooters">
+                            <option value="activa">Honda Activa 6G - ₹399/day</option>
+                            <option value="jupiter">TVS Jupiter - ₹379/day</option>
+                        </optgroup>
+                        <optgroup label="Cars">
+                            <option value="swift">Maruti Suzuki Swift - ₹1499/day</option>
+                            <option value="i20">Hyundai i20 - ₹1699/day</option>
+                            <option value="city">Honda City - ₹1999/day</option>
+                        </optgroup>
+                        <optgroup label="SUVs">
+                            <option value="creta">Hyundai Creta - ₹2499/day</option>
+                            <option value="fortuner">Toyota Fortuner - ₹3999/day</option>
+                        </optgroup>
+                        <optgroup label="Electric Vehicles">
+                            <option value="nexon">Tata Nexon EV - ₹2499/day</option>
+                            <option value="ola">Ola S1 Pro - ₹699/day</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="rental-type">Rental Type</label>
+                    <select id="rental-type" required>
+                        <option value="">Select rental type</option>
+                        <option value="self">Self Drive</option>
+                        <option value="chauffeur">With Chauffeur</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="pickup-location">Pickup Location</label>
+                    <select id="pickup-location" required>
+                        <option value="">Select pickup location</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="mumbai">Mumbai</option>
+                        <option value="bangalore">Bangalore</option>
+                        <option value="chennai">Chennai</option>
+                        <option value="hyderabad">Hyderabad</option>
+                        <option value="kolkata">Kolkata</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="pickup-date">Pickup Date & Time</label>
+                    <input type="datetime-local" id="pickup-date" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="return-date">Return Date & Time</label>
+                    <input type="datetime-local" id="return-date" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required placeholder="Enter your phone number">
+                </div>
+
+                <div class="input-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" required placeholder="Enter your complete address" rows="3"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="id-proof">ID Proof</label>
+                    <select id="id-proof" required>
+                        <option value="">Select ID Proof</option>
+                        <option value="aadhar">Aadhar Card</option>
+                        <option value="pan">PAN Card</option>
+                        <option value="passport">Passport</option>
+                        <option value="driving">Driving License</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="id-number">ID Number</label>
+                    <input type="text" id="id-number" required placeholder="Enter your ID number">
+                </div>
+
+                <div class="input-group">
+                    <label for="special-requests">Special Requests</label>
+                    <textarea id="special-requests" placeholder="Any special requests?" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
